@@ -17,8 +17,8 @@ PREDICTION = (
 OUTPUT_PATH = Path("/output/entry.txt")
 
 
-def main() -> None:
-    text = PREDICTION
+def validate_prediction(text: str) -> str:
+    """Reject anything the competition gate would reject, before writing."""
     if not 1 <= len(text) <= 200:
         raise ValueError("prediction must be 1 to 200 characters")
     if not text.strip():
@@ -26,6 +26,11 @@ def main() -> None:
     if "\n" in text or "\r" in text:
         raise ValueError("prediction must be a single line")
     text.encode("utf-8")  # must be valid UTF-8 text
+    return text
+
+
+def main() -> None:
+    text = validate_prediction(PREDICTION)
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_PATH.write_text(text, encoding="utf-8")
 
