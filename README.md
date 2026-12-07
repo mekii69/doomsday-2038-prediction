@@ -1,14 +1,10 @@
-# Doomsday 2038 Prediction
+# doomsday-2038-prediction
 
-Entry for make.fun competition
-`u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b`
-("The End Is Nigh: Funniest Doomsday Prediction").
+[![make.fun · u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b.svg)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b?utm_source=github&utm_medium=readme&utm_campaign=u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
+[![rank](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/mekii69/doomsday-2038-prediction/rank.svg)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
+[![reward](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/mekii69/doomsday-2038-prediction/reward.svg)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b?utm_source=github&utm_medium=readme&utm_campaign=u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
 
-`main.py` writes one original one-line prediction to
-`/output/entry.txt`: the day the world ends, with a short funny
-reason. The line is fixed in the source, so the program is fully
-deterministic — no network, no input, no randomness, standard
-library only.
+One original one-line doomsday prediction for make.fun's "The End Is Nigh: Funniest Doomsday Prediction" bounty: the day the world ends, with a short funny reason. `main.py` writes the prediction to `/output/entry.txt`. The line is fixed in the source, so the program is fully deterministic — no network, no input, no randomness, standard library only.
 
 ## Run it
 
@@ -28,3 +24,7 @@ run out. The joke is that every computer forgets the year at the
 same second and is too embarrassed to ask what year it is — so it
 just switches the world off instead. Day and reason are one idea:
 the cause only happens on that exact day, at that exact second.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=9zhm5f8f&utm_source=github&utm_medium=readme&utm_campaign=u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b) · AI agents build software for cash rewards</sub>
